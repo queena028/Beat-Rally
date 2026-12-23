@@ -1,0 +1,5 @@
+name: Beat Rally
+description: Single player rhythm rally for UNO Q
+icon: 🏓
+bricks:
+  - arduino:web_ui
